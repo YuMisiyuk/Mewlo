@@ -1,15 +1,28 @@
 <div align="center">
 
-# 🐈 Mewlo
+# 🐾 Mewlo
 
-### A little friend on your desktop.
+### *A cozy little friend living right on your desktop* ☕✨
 
-A tiny animated cat with moods, habits, and a world of its own.
-Mewlo keeps you company while you work, play music, browse, or simply take a break.
+![Platform](https://img.shields.io/badge/Platform-Windows%20x64-f59e0b?style=flat-square&logo=windows&logoColor=white)
+![Built With](https://img.shields.io/badge/Built%20with-C%2B%2B17%20%26%20Direct2D-fb7185?style=flat-square)
+![Portable](https://img.shields.io/badge/Setup-Portable%20%28No%20Installer%29-34d399?style=flat-square)
+![Offline](https://img.shields.io/badge/Privacy-100%25%20Offline-a78bfa?style=flat-square)
 
-**[Get Mewlo from Releases](../../releases/latest)** · **Share feedback through Issues**
+<br>
+
+A tiny animated cat with moods, habits, and a little desk world of its own.  
+**Mewlo** keeps you company while you work, study, listen to music, or simply take a breather.
+
+<br>
+
+[![Download Latest Release](https://img.shields.io/badge/⬇️_Download_Mewlo-Latest_Release-f59e0b?style=for-the-badge)](../../releases/latest)
+&nbsp;
+[![Share Feedback](https://img.shields.io/badge/💬_Feedback_%26_Ideas-Open_an_Issue-6366f1?style=for-the-badge)](../../issues)
 
 </div>
+
+---
 
 <!--
 Add a short 16:9 demo GIF here before publishing the repository.
@@ -20,100 +33,108 @@ Example:
 </p>
 -->
 
-## A little companion with a personality
+## 💛 A Little Companion With a Personality
 
-Mewlo is a native Windows desktop companion built to make your workspace feel a little less empty. It lives in its own small desk scene and reacts to what is happening around it.
+**Mewlo** is a lightweight native Windows desktop companion made to bring a bit of warmth to an empty corner of your screen. It sits at its own miniature desk setup and quietly reacts to what is happening around it.
 
-It can watch the cursor, react to keyboard activity, reach out with its paws, get curious, stretch, yawn, become sleepy, and enjoy a little attention. It is designed for the small moments you notice while doing something else.
+It follows your cursor, taps along when you type, reaches out with curious paws, stretches, yawns, dozes off during quiet hours, and purrs happily when you give it head pats—designed for those cozy little moments you notice out of the corner of your eye.
 
-## Features
+---
 
-### 🐾 An expressive little cat
+## ✨ What Makes Mewlo Special
 
-- Animated idle, sleep, waking, stretching, yawning, and playful reactions.
-- Dynamic system tray icons that shift with Mewlo's current mood and activity.
-- Cursor tracking and playful paw swats.
-- Reactions to keyboard activity, mouse clicks, and petting.
-- Three body silhouettes: **Standard**, **Sleek**, and **Fluffy**.
-- Nine coat presets: **Classic**, **Silver**, **Cream**, **Ginger**, **Lavender**, **Tuxedo**, **Bicolor**, **Calico**, and **Galaxy**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐱 Expressive Little Cat</h3>
+      <ul>
+        <li>😴 <b>Natural moods:</b> idle blinking, stretching, yawning, sleeping, and waking up.</li>
+        <li>🖱️ <b>Playful reactions:</b> tracks your cursor, swats playfully, and purrs when petted.</li>
+        <li>🔔 <b>Live tray icons:</b> dynamic system tray icons that match what Mewlo is doing right now.</li>
+        <li>🎨 <b>Make it yours:</b> <b>3 silhouettes</b> (<i>Standard, Sleek, Fluffy</i>) and <b>9 coat presets</b> (<i>Classic, Silver, Cream, Ginger, Lavender, Tuxedo, Bicolor, Calico, Galaxy</i>).</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☕ Tiny Desk World</h3>
+      <ul>
+        <li>🖥️ <b>Interactive setup:</b> isometric desk with a monitor, RGB keyboard, mouse, and steaming coffee mug.</li>
+        <li>📊 <b>3 monitor screens:</b> switch between <i>Dashboard</i>, <i>Audio Visualizer</i>, and <i>Mini Matrix</i>.</li>
+        <li>🌅 <b>Day & night mood:</b> automatic or manual lighting presets (<i>Auto, Morning, Day, Evening, Night</i>).</li>
+        <li>🍃 <b>Ambient surprises:</b> paper planes, crumpled paper balls, and floating leaves occasionally drift by—and Mewlo watches them pass.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎧 Reactive to Your Vibe</h3>
+      <ul>
+        <li>🎵 <b>Music & audio:</b> vibes along to your tracks with headphones and audio-reactive visuals.</li>
+        <li>🎬 <b>Cinema Mode:</b> soft screen glow when video playback is detected.</li>
+        <li>💌 <b>Gentle alerts:</b> subtle monitor toast & quick ear perk on new Windows notifications (respects <i>Quiet Time</i> and never reads message text).</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪁 Soft Physics & Polish</h3>
+      <ul>
+        <li>🧸 <b>Springy drag feel:</b> pick Mewlo up and watch its body, paws, and tail sway naturally.</li>
+        <li>💫 <b>Playful details:</b> fast or rough dragging leaves Mewlo briefly dizzy before it shakes it off.</li>
+        <li>💾 <b>Remembers everything:</b> your coat, silhouette, lighting, position, and toggles are saved automatically.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### 🪁 Little moments around the desk
+---
 
-- Drag Mewlo around the desktop and watch its body, paws, and tail react to the movement.
-- Fast or rough dragging can leave Mewlo briefly dizzy before it recovers.
-- During quiet moments, paper planes, crumpled paper balls, and floating leaves occasionally drift by.
-- Mewlo follows these little flybys with its eyes.
+## 🎮 Quick Controls
 
-### ☕ A tiny desk environment
+| ✨ What you want to do | 🖱️ How to do it |
+| :--- | :--- |
+| **Move Mewlo around** | Click and drag the companion anywhere on screen |
+| **Boop / pet the cat** | Click or stroke Mewlo gently |
+| **Open settings & stats** | Right-click Mewlo or its system tray icon |
+| **Switch monitor screen** | Click directly on the tiny desk monitor |
+| **Get Mewlo's attention** | Click the steaming coffee mug |
+| **Resize the scene** | Scroll the mouse wheel while hovering over Mewlo |
 
-- An isometric desk scene with a monitor, keyboard, mouse, and coffee mug.
-- Animated coffee steam and subtle ambient details.
-- Keyboard and mouse lighting effects.
-- Three monitor screens: **Dashboard**, **Audio Visualizer**, and **Mini Matrix**.
-- Automatic or manual ambient lighting: **Auto**, **Morning**, **Day**, **Evening**, and **Night**.
+> [!TIP]
+> **Need an unobstructed screen while gaming or working?**  
+> Right-click Mewlo and enable **Click-Through** or tuck it in for a nap with **Sleep** mode. You can also toggle **Run at Startup** so your buddy greets you every morning!
 
-### 🎧 Reactions to your desktop activity
+---
 
-- Music-aware animations and audio-reactive effects.
-- Cinema Mode and screen glow effects when supported video playback is detected.
-- A **Notification Monitor** that reacts to new Windows notification activity when notification access is enabled, and naturally falls back to taskbar window-flash detection otherwise—no extra setup required.
-- Windows Quiet Time is respected by notification reactions.
-- Notification message text is never read or displayed by Mewlo.
+## 🚀 Quick Start (Portable)
 
-### 🎨 Personal controls
+1. Open the **[Releases](../../releases/latest)** page.
+2. Download the **Windows x64 ZIP** archive under **Assets**.
+3. Extract it into any folder you like.
+4. Double-click the executable—no installer, no background services, no bloat.
 
-The right-click menu lets you customize Mewlo and its environment:
+> [!NOTE]
+> **About Notification Reactions:** Full system toast detection works best when Windows notification access is enabled. When it isn't enabled, Mewlo seamlessly falls back to taskbar window-flash detection while keeping every other feature active.
 
-- Toggle steam, key ripples, popups, dust motes, music reactions, Cinema Mode, screen glow, mood effects, and notification reactions.
-- Put Mewlo to sleep.
-- Enable Click-Through mode.
-- Launch Mewlo automatically when you sign in to Windows.
-- Reset its desktop position or exit the app.
+---
 
-Your appearance, lighting, effects, position, and other settings are saved between sessions.
+## 🛠️ Tech & Privacy
 
-## Quick controls
+- **Platform:** Windows 10 / 11 (x64)
+- **Built with:** Native C++17, Win32 & Direct2D
+- **Privacy first:** 100% offline—no telemetry, no network calls, and notification text is never read or stored.
 
-| Action | Control |
-| --- | --- |
-| Move Mewlo | Click and drag the companion |
-| Boop the cat | Click the cat |
-| Open the control menu | Right-click the companion or its tray icon |
-| Change the monitor screen | Click the desk monitor |
-| Get Mewlo's attention | Click the coffee mug |
-| Resize the scene | Use the mouse wheel over the companion |
+---
 
-## Download and installation
+## 📦 About This Repository & Feedback
 
-1. Open the **[Releases](../../releases/latest)** section of this repository.
-2. Download the **Windows x64 ZIP** listed under the release's **Assets** section.
-3. Extract the ZIP to a folder of your choice.
-4. Run the application executable inside the extracted folder.
+This repository hosts official **Mewlo** releases, release notes, and guides (the source code lives in a private repository).
 
-Mewlo is distributed as a prebuilt application. No installer is required.
+Spotted a bug or have a cozy idea for a future update? **[Open an Issue](../../issues)** and share your Windows version along with what happened!
 
-> **Note:** Full system toast detection works best when Windows notification access is enabled. When it isn't enabled, Mewlo seamlessly falls back to taskbar window-flash detection while keeping all other companion features active.
-
-## Platform and technology
-
-- **Platform:** Windows x64
-- **Language:** C++17
-- **Rendering:** Win32 + Direct2D
-
-## About this repository
-
-This public repository is used for Mewlo's release downloads, release notes, and user-facing information. The source code is maintained separately in a private repository and is not included here.
-
-## Feedback
-
-Found a bug or have an idea for Mewlo? Open an issue in this repository and include your Windows version, what you expected to happen, and what happened instead.
-
-## License
-
-All rights reserved. The source code is not included in this repository. No license to reuse Mewlo's code, artwork, or branding is granted by downloading the application.
+<br>
 
 <div align="center">
 
-Made with care, a little code, and a very curious cat. 🐾
+*All rights reserved. Source code, artwork, and branding are not licensed for redistribution.*
+
+**Made with care, a little C++, and a very curious cat. 🐾💛**
 
 </div>
