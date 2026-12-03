@@ -5,8 +5,9 @@
 ### *A cozy little friend living right on your desktop* ☕✨
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-f59e0b?style=flat-square&logo=windows&logoColor=white)
-![Built With](https://img.shields.io/badge/Built%20with-C%2B%2B17%20%26%20Direct2D-fb7185?style=flat-square)
-![Portable](https://img.shields.io/badge/Setup-Portable%20%28No%20Installer%29-34d399?style=flat-square)
+![Size](https://img.shields.io/badge/App_Size-~700%20KB-10b981?style=flat-square)
+![RAM](https://img.shields.io/badge/Memory-~20%20MB-38bdf8?style=flat-square)
+![Built With](https://img.shields.io/badge/Native-C%2B%2B17%20%26%20Direct2D-fb7185?style=flat-square)
 ![Offline](https://img.shields.io/badge/Privacy-100%25%20Offline-a78bfa?style=flat-square)
 
 <br>
@@ -103,6 +104,19 @@ It follows your cursor, taps along when you type, reaches out with curious paws,
 
 ---
 
+## 🪶 Featherlight by Design
+
+Unlike heavy Electron, Chromium, or Python-based desktop toys that quietly eat hundreds of megabytes in the background, **Mewlo** is handcrafted in native **C++17**, **Win32**, and **Direct2D**.
+
+| Metric | Footprint |
+| :--- | :--- |
+| 📦 **Executable Size** | **~700 KB** (single portable `.exe`, no runtime bloat) |
+| 🧠 **Memory (RAM)** | **~20 MB** |
+| ⚡ **CPU Usage** | **~2–3% peak** (near-zero when idle or sleeping) |
+| 🔒 **Privacy** | **100% offline** — zero network calls, zero telemetry |
+
+---
+
 ## 🚀 Quick Start (Portable)
 
 1. Open the **[Releases](../../releases/latest)** page.
@@ -112,14 +126,6 @@ It follows your cursor, taps along when you type, reaches out with curious paws,
 
 > [!NOTE]
 > **About Notification Reactions:** Full system toast detection works best when Windows notification access is enabled. When it isn't enabled, Mewlo seamlessly falls back to taskbar window-flash detection while keeping every other feature active.
-
----
-
-## 🛠️ Tech & Privacy
-
-- **Platform:** Windows 10 / 11 (x64)
-- **Built with:** Native C++17, Win32 & Direct2D
-- **Privacy first:** 100% offline—no telemetry, no network calls, and notification text is never read or stored.
 
 ---
 
