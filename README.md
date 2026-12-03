@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🐾 Mewlo
+<img src="assets/mewlo-icon.png" alt="Mewlo" width="128">
+
+# Mewlo 🐾
 
 ### *A cozy little friend living right on your desktop* ☕✨
 
